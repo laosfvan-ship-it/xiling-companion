@@ -1,0 +1,9 @@
+name = "xiling-companion-8a4213"
+main = "dist/server/index.js"
+compatibility_date = "2026-11-27"
+workers_dev = true
+
+[vars]
+LLM_PROVIDER_ORDER = "deepseek"
+LLM_TIMEOUT_MS = "12000"
+LLM_PUBLIC_ENABLED = "true"

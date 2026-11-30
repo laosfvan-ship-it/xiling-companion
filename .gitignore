@@ -1,0 +1,9 @@
+
+# Local acceptance output
+acceptance/
+
+.env
+.env.local
+dist/server/
+.dev.vars*
+.wrangler/

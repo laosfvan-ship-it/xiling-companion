@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: xiling-companion
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: LLM_PROVIDER_ORDER
+        value: deepseek
+      - key: LLM_TIMEOUT_MS
+        value: "12000"
+      - key: LLM_PUBLIC_ENABLED
+        value: "false"
+      - key: DEEPSEEK_API_KEY
+        sync: false
