@@ -7,3 +7,6 @@ acceptance/
 dist/server/
 .dev.vars*
 .wrangler/
+
+.netlify-build/
+.netlify/
